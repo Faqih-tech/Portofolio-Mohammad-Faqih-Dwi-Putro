@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Mohammad Faqih Dwi Putro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-industrial {
+            background-color: #0f172a;
+        }
+
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 15s linear infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .animate-float {
+            animation: float 5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-industrial text-slate-200">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-morphism px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter">
+                <span class="text-red-500">M.</span><span class="text-yellow-400">FAQIH</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#beranda" class="hover:text-red-500 transition">Beranda</a>
+                <a href="#pengalaman" class="hover:text-yellow-400 transition">Pengalaman</a>
+                <a href="#asisten" class="hover:text-green-500 transition">Asistensi</a>
+                <a href="#keahlian" class="hover:text-red-500 transition">Keahlian</a>
+            </div>
+            <a href="mailto:mohammadfaqihdwiputroo@gmail.com" class="bg-yellow-500 text-black px-4 py-2 rounded-full text-xs font-bold hover:bg-yellow-400 transition uppercase">Hubungi Saya</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="min-h-screen flex items-center pt-20 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <div class="inline-block px-3 py-1 border border-red-500 text-red-500 text-xs font-bold mb-4 rounded uppercase tracking-wider">S-1 Teknik Mesin</div>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                    MOHAMMAD FAQIH <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-yellow-400 to-green-500">
+                        DWI PUTRO
+                    </span>
+                </h1>
+                <p class="text-slate-400 text-lg mb-8 max-w-lg leading-relaxed">
+                    Seorang Mechanical Engineer lulusan UMY yang berfokus pada perancangan mekanik, sistem manufaktur, dan efisiensi konversi energi. Memiliki rekam jejak kuat dalam asistensi laboratorium dan industri pertambangan.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#pengalaman" class="px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-lg transition shadow-lg shadow-red-900/20">Eksplorasi Profil</a>
+                    <a href="https://www.linkedin.com/in/mohammadfaqih" target="_blank" class="px-8 py-3 border border-slate-700 hover:bg-slate-800 rounded-lg transition">LinkedIn</a>
+                </div>
+            </div>
+
+            <!-- New Aesthetic Industrial Graphic (No Image Frame) -->
+            <div class="relative flex justify-center items-center">
+                <!-- Decorative Circle Glow -->
+                <div class="absolute w-80 h-80 bg-red-500/10 rounded-full blur-3xl"></div>
+                
+                <div class="relative animate-float">
+                    <!-- Main Industrial Icon Composition -->
+                    <div class="w-64 h-64 md:w-80 md:h-80 glass-morphism rounded-3xl flex items-center justify-center border border-white/10 shadow-2xl relative overflow-hidden">
+                        <i class="fa-solid fa-gears text-[120px] md:text-[180px] text-slate-800/40 animate-spin-slow"></i>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center">
+                            <i class="fa-solid fa-compass-drafting text-5xl md:text-7xl text-yellow-500 mb-4 opacity-80"></i>
+                            <div class="h-1 w-16 bg-red-500 rounded-full mb-2"></div>
+                            <span class="text-[10px] uppercase tracking-[0.4em] font-black text-slate-400">Precision Engineering</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Badge 1 (Yellow) -->
+                    <div class="absolute -top-6 -right-6 glass-morphism p-4 rounded-xl border-l-4 border-yellow-500 shadow-xl">
+                        <div class="text-yellow-400 font-black text-xl">3.61</div>
+                        <div class="text-[8px] text-slate-400 uppercase font-bold tracking-widest">IPK Kumulatif</div>
+                    </div>
+
+                    <!-- Floating Badge 2 (Green) -->
+                    <div class="absolute -bottom-6 -left-6 glass-morphism p-4 rounded-xl border-l-4 border-green-500 shadow-xl">
+                        <i class="fa-solid fa-shield-halved text-green-500 text-xl mb-1"></i>
+                        <div class="text-[8px] text-slate-400 uppercase font-bold tracking-widest">Sertifikasi K3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="pengalaman" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex items-center">
+                <span class="w-12 h-1 bg-red-500 mr-4"></span> Pengalaman Kerja & Organisasi
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-morphism p-8 rounded-2xl border-l-4 border-yellow-500">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-yellow-500 uppercase tracking-tight">PT. Bukit Asam Tbk</h3>
+                            <p class="text-slate-400 text-sm italic">Divisi Coal Handling Facility (CHF)</p>
+                        </div>
+                        <span class="text-xs bg-yellow-500/10 text-yellow-500 px-3 py-1 rounded-full font-bold border border-yellow-500/20 uppercase">Internship</span>
+                    </div>
+                    <ul class="text-sm space-y-3 text-slate-300">
+                        <li class="flex items-start"><i class="fa-solid fa-check text-red-500 mt-1 mr-3"></i>Perawatan mekanik pada sistem conveyor dan crusher batubara.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-red-500 mt-1 mr-3"></i>Monitoring distribusi batubara untuk efisiensi operasional.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-red-500 mt-1 mr-3"></i>Identifikasi potensi kegagalan komponen mekanis.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-morphism p-8 rounded-2xl border-l-4 border-red-500">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-red-500 uppercase tracking-tight">ICITAMEE UMY 2024</h3>
+                            <p class="text-slate-400 text-sm italic">Organizing Committee Staff</p>
+                        </div>
+                        <span class="text-xs bg-red-500/10 text-red-500 px-3 py-1 rounded-full font-bold border border-red-500/20 uppercase">Committee</span>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Mengkordinasikan aspek teknis dan logistik pada konferensi internasional teknik mesin, menjembatani komunikasi antar peneliti dan praktisi global.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab Assistant Section -->
+    <section id="asisten" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black mb-4 uppercase tracking-tighter">Kepakaran Laboratorium</h2>
+                <div class="h-1 w-24 bg-green-500 mx-auto mb-4"></div>
+                <p class="text-slate-400 text-sm uppercase tracking-[0.2em]">Membimbing 500+ Mahasiswa dalam Berbagai Mata Kuliah Teknik</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-morphism p-6 rounded-xl border-t-4 border-green-500 text-center skill-card">
+                    <i class="fa-solid fa-microscope text-3xl text-green-500 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-sm uppercase">Struktur Material</h4>
+                    <p class="text-[11px] text-slate-400">Pengujian tarik, bending, dan kekerasan logam (100 Mhs).</p>
+                </div>
+                <div class="glass-morphism p-6 rounded-xl border-t-4 border-yellow-400 text-center skill-card">
+                    <i class="fa-solid fa-snowflake text-3xl text-yellow-400 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-sm uppercase">Termodinamika</h4>
+                    <p class="text-[11px] text-slate-400">Analisis siklus refrigerasi dan AC (150 Mhs).</p>
+                </div>
+                <div class="glass-morphism p-6 rounded-xl border-t-4 border-red-500 text-center skill-card">
+                    <i class="fa-solid fa-solar-panel text-3xl text-red-500 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-sm uppercase">Konversi Energi</h4>
+                    <p class="text-[11px] text-slate-400">Eksperimen panel surya dan turbin fluida (200 Mhs).</p>
+                </div>
+                <div class="glass-morphism p-6 rounded-xl border-t-4 border-slate-500 text-center skill-card">
+                    <i class="fa-solid fa-vector-square text-3xl text-slate-500 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-sm uppercase">Statika Struktur</h4>
+                    <p class="text-[11px] text-slate-400">Analisis beban dan keseimbangan struktur statis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="keahlian" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12">Pencapaian Utama</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="relative bg-slate-900 p-6 rounded-xl border-b-2 border-yellow-500">
+                    <i class="fa-solid fa-award text-yellow-400 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-lg mb-2">Juara 1 Rancang Bangun</h5>
+                    <p class="text-xs text-slate-400 mb-4">UMY - 2024</p>
+                    <p class="text-sm text-slate-300">Kompetisi inovasi desain mekanik tingkat universitas.</p>
+                </div>
+                <div class="relative bg-slate-900 p-6 rounded-xl border-b-2 border-green-500">
+                    <i class="fa-solid fa-shield-check text-green-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-lg mb-2">Ahli K3 Umum</h5>
+                    <p class="text-xs text-slate-400 mb-4">Kemnaker RI / BNSP - 2024</p>
+                    <p class="text-sm text-slate-300">Sertifikasi keselamatan kerja standar industri.</p>
+                </div>
+                <div class="relative bg-slate-900 p-6 rounded-xl border-b-2 border-red-500">
+                    <i class="fa-solid fa-cube text-red-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-lg mb-2">SolidWorks Specialist</h5>
+                    <p class="text-xs text-slate-400 mb-4">Mechanical Design - 2022</p>
+                    <p class="text-sm text-slate-300">Modeling 3D dan simulasi engineering tingkat lanjut.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <h4 class="font-black text-2xl uppercase tracking-tighter">Mohammad Faqih <span class="text-red-500">Dwi Putro</span></h4>
+                <p class="text-slate-500 text-sm mt-1">Bentiring, Kota Bengkulu | Mechanical Engineering</p>
+            </div>
+            <div class="flex space-x-8 text-2xl">
+                <a href="mailto:mohammadfaqihdwiputroo@gmail.com" class="hover:text-red-500 transition-all"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/mohammadfaqih" class="hover:text-yellow-400 transition-all"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-green-500 transition-all"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-12 text-[10px] text-slate-600 uppercase tracking-[0.5em]">
+            &copy; 2024 Portofolio Teknik Mesin
+        </div>
+    </footer>
+
+</body>
+</html>
